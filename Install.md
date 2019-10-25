@@ -4,7 +4,7 @@ git clone https://github.com/maximuskowalski/smount.git
 
 cd smount
 ```
-Edit or create your set file - see [sets](https://github.com/maximuskowalski/smount/wiki/Sets) for example.
+**Edit or create** your set file - see [sets](https://github.com/maximuskowalski/smount/wiki/Sets) for example.
 
 **Config rclone** so all mount points are authorised and named. You can generate an [rclone](https://rclone.org/) compatible text file if required using the included [rgen.sh](https://github.com/maximuskowalski/smount/wiki/Rclone) tool.
 
