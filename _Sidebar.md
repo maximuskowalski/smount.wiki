@@ -1,4 +1,9 @@
-Install
-Sets
-Rclone Config
-Requirements
+# [[Home]]
+
+# Install
+
+## **Install**
+- [[Install]]
+- [[Sets]]
+- [[Rclone]]
+- [[Requirements]]
