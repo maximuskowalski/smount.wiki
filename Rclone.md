@@ -29,4 +29,4 @@ A simple
 ```
 $rclone lsd remote:
 ```
-Will list directories in a single remote to enable auth verification.
+Will list directories in a single remote to enable authorisation verification.
