@@ -4,11 +4,11 @@ git clone https://github.com/maximuskowalski/smount.git
 
 cd smount
 ```
-Edit or create your set file - see sets for examples.
+Edit or create your set file - see [sets](https://github.com/maximuskowalski/smount/wiki/Sets) for example.
 
-**Config rclone** so all mount points are authorised and named. You can generate an rclone compatible text file if required using the included rgen.sh tool.
+**Config rclone** so all mount points are authorised and named. You can generate an [rclone](https://rclone.org/) compatible text file if required using the included [rgen.sh](https://github.com/maximuskowalski/smount/wiki/Rclone) tool.
 
-**Edit** `mountup.sh` to include your variables. You will need to add your USER and GROUP. If you wish to place your set dir elsewhere you can add the path too.
+**Edit** `mountup.sh` to include your variables. You will need to add your USER and GROUP. If you wish to place your set directory elsewhere you can add the path too.
 ```
 USER=max #user name goes here
 GROUP=max #group name goes here
