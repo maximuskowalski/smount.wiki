@@ -73,3 +73,13 @@ Replace this line in the service file:
 
 Check mount:
 > ls /mnt/unionfs/
+
+[[Plex or Emby Setup]]
+
+> cd ~/cloudbox
+
+> sudo ansible-playbook cloudbox.yml --tags plex
+
+or
+
+> sudo ansible-playbook cloudbox.yml --tags emby
