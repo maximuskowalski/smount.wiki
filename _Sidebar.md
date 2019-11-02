@@ -7,4 +7,4 @@
 - [[Requirements]]
 
 # Extra
-- [[MediBox Setup|MediBox-Setup-(TD-Edition)]]
+- [[MediBox Setup]]
