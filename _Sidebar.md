@@ -7,4 +7,4 @@
 - [[Requirements]]
 
 # Extra
-- [[MediBox Setup]]
+- [[MediBox Setup|https://github.com/maximuskowalski/smount/wiki/MediBox-Setup-(TD-Edition)]]
