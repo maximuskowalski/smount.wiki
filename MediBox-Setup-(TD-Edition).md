@@ -26,6 +26,9 @@
 
 **RGEN**
 _rclone setup_
+> git clone https://github.com/maximuskowalski/smount.git
+
+> cd smount
 
 > sudo nano rgen.sh
 
@@ -39,7 +42,6 @@ Run `rclone config` and edit each mount to auth the token
 
 **Mount Setup**
 
-> git clone https://github.com/maximuskowalski/smount.git
 > cd smount
 
 > sudo nano mountup.sh
@@ -55,17 +57,13 @@ Run `rclone config` and edit each mount to auth the token
 Run the script:
 > ./mountup.sh set.mount
 
-Successful result looks like this:
-
-`sharedrive vfs mounts complete`
-
 **MergerFS Setup**
 
 > sudo nano /etc/systemd/system/mergerfs.service
 
 Replace this line in the service file:
 
-> /mnt/local=RW:/mnt/remote=NC:/mnt/sharedrives/zd*=RO /mnt/unionfs
+> /mnt/local=RW:/mnt/remote=NC:/mnt/sharedrives/share-drive-name*=RO /mnt/unionfs
 
 > sudo systemctl daemon-reload
 
