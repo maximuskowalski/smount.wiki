@@ -4,4 +4,6 @@ Takes a list of sharedrives and creates rclone VFS mounts.
 
 Rclone config files can be generated to copy paste to your rclone config if needed.
 
+See [[Troubleshooting]] if script doesn't work before running again.
+
 Develop branch has custom mount paths and a mergerfs service file generator, see [trapexit/mergerfs](https://github.com/trapexit/mergerfs) for installation if needed.
