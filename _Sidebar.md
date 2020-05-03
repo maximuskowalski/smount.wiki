@@ -8,4 +8,4 @@
 - [[Troubleshooting]]
 
 # Extra
-- [[MediBox Setup|https://github.com/maximuskowalski/smount/wiki/MediBox-Setup-(TD-Edition)]]
+- [[MediaBox Setup|https://github.com/maximuskowalski/smount/wiki/TD Setup (MediaBox)]]
