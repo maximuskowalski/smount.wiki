@@ -1,3 +1,5 @@
+**PLEASE NOTE** Master branch supports stable rclone, to use services requiring the newer beta flags such as sarotate use `sarotate-rclonebeta` branch.
+
 **Clone the repository.**
 ```
 git clone https://github.com/maximuskowalski/smount.git
